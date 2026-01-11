@@ -1,5 +1,7 @@
 /Owners: Adam Spivak, Maddy Lazar/ | /Last Updated 1-11-2026/ | /Status: Draft/
 
+<img width="1024" height="1024" alt="FinalLogo" src="https://github.com/user-attachments/assets/ac63e922-cf29-4799-b0ac-756c16cf16f9" />
+
 * Start Here
 This wiki is the single source of truth for What Makes Me Itch.
 
