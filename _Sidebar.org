@@ -2,4 +2,4 @@
 * Start Here
 [[https://github.com/Spivak-adam/What-makes-me-itch/wiki][Home]]
 
-* Required
+[[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Project-Overview-&-Scope][Project Overview & Scope]]
