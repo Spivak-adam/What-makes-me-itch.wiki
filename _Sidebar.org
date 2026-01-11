@@ -1,5 +1,5 @@
 * Navigation
 * Start Here
-[[url][Home]]
+[[https://github.com/Spivak-adam/What-makes-me-itch/wiki][Home]]
 
 * Required
