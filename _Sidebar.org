@@ -1,5 +1,3 @@
 * Navigation
-* Start Here
-[[https://github.com/Spivak-adam/What-makes-me-itch/wiki][Home]]
-
-[[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Project-Overview-&-Scope][Project Overview & Scope]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki][Home]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Project-Overview-&-Scope][Project Overview & Scope]]
