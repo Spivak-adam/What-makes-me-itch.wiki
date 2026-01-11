@@ -1,0 +1,27 @@
+/Owners: Adam Spivak, Maddy Lazar/ | /Last Updated 1-11-2026/ | /Status: Draft/
+
+* Start Here
+This wiki is the single source of truth for What Makes Me Itch.
+
++ [[url][Project Overview & Goals]]
+- test
++ [[url][Team Standards for Development]]
+- test
++ [[url][Requirements & Scope]]
+- test
++ [[url][System Design (with diagrams)]]
+- test
++ [[url][Developer Stepup & Project Conventions]]
+- test
++ [[url][Decision log (short design notes)]]
+- test
++ [[url][Release Plan & Notes (milestone/demos)]]
+- test
++ [[url][Handoff, Reflection, and Future Work]]
+- test
++ [[url][Architecture Decision Records (ADRs)]]
+- test
++ [[url][API Specs]]
+- test
++ [[url][How it works]]
+- test
