@@ -5,25 +5,25 @@
 * Start Here
 This wiki is the single source of truth for What Makes Me Itch.
 
-+ [[url][Project Overview & Goals]]
-- test
-+ [[url][Team Standards for Development]]
-- test
-+ [[url][Requirements & Scope]]
-- test
-+ [[url][System Design (with diagrams)]]
-- test
-+ [[url][Developer Stepup & Project Conventions]]
-- test
-+ [[url][Decision log (short design notes)]]
-- test
-+ [[url][Release Plan & Notes (milestone/demos)]]
-- test
-+ [[url][Handoff, Reflection, and Future Work]]
-- test
-+ [[url][Architecture Decision Records (ADRs)]]
-- test
-+ [[url][API Specs]]
-- test
-+ [[url][How it works]]
-- test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Project-Overview-&-Scope][Project Overview & Goals]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Team-Standards-for-Development][Team Standards for Development]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Requirements-&-Scope][Requirements & Scope]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/System-Design-(with-diagrams)][System Design (with diagrams)]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Developer-Setup-&-Project-Conventions][Developer Stepup & Project Conventions]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Decision-log-(short-design-notes)][Decision log (short design notes)]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Release-Plan-&-Notes-(milestone-demos)][Release Plan & Notes (milestone/demos)]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Handoff,-Reflection,-and-Future-Work][Handoff, Reflection, and Future Work]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Architecture-Decision-Records-(ADRs)][Architecture Decision Records (ADRs)]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/API-Specs][API Specs]]
+ - test
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/How-it-works][How it works]]
+ - test
