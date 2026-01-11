@@ -1,3 +1,13 @@
 * Navigation
 [[https://github.com/Spivak-adam/What-makes-me-itch/wiki][Home]]
 + [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Project-Overview-&-Scope][Project Overview & Scope]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Team-Standards-for-Development][Team Standards for Development]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Requirements-&-Scope][Requirements & Scope]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/System-Design-(with-diagrams)][System Design (with diagrams)]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Developer-Setup-&-Project-Conventions][Developer Stepup & Project Conventions]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Decision-log-(short-design-notes)][Decision log (short design notes)]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Release-Plan-&-Notes-(milestone-demos)][Release Plan & Notes (milestone/demos)]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Handoff,-Reflection,-and-Future-Work][Handoff, Reflection, and Future Work]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/Architecture-Decision-Records-(ADRs)][Architecture Decision Records (ADRs)]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/API-Specs][API Specs]]
++ [[https://github.com/Spivak-adam/What-makes-me-itch/wiki/How-it-works][How it works]]
