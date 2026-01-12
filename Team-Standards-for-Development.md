@@ -8,22 +8,47 @@ _Owners: Adam Spivak, Maddy Lazar | Last Updated 1-12-2026 | Status: Draft_
 - Primary channel:
   + GitHub Issues & Pull Requests (source of truth)
   + Discord
-- Response expectations: TBD
-- Meeting cadence: TBD
-- Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
+- Response expectations:
+  + Github issue / PR comments: within 24 hours
+  + Blocking issues: same day when possible
+- Meeting cadence:
+  + Weekly async check-in via GitHub issues or notes
+  + Ad-hoc sync meetings as needed for design or blocks
+- Decision capture: 
+  + [Architecture Decision Records (ADRs)](https://github.com/Spivak-adam/What-makes-me-itch/wiki/Architecture-Decision-Records-(ADRs))
 
 ## Coding Standards
-- Languages & style guides: TBD
-- Formatting: TBD
-- Linting: TBD
-- Commenting & documentation: TBD
-- Static analysis: TBD
+- Languages & style guides: 
+  + Flutter (Dart):
+  + Backend (Flask)
+- Formatting:
+  + Dart: dart format
+  + Python: black
+- Linting: 
+  + Flutter: flutter analyze
+  + Python: flake8
+- Commenting & documentation: 
+  + Public functions and services require doc comments
+  + Complex logic must include inline explanations
+  + README and Wiki updated when behavior changes
+- Static analysis: 
+  + Use built-in language analyzers
+  + Fix warnings before merging to main
 
 ## Testing Plan & How to Run Tests
 ### What we test
-- Unit tests: TBD
-- Integration tests: TBD
-- Manual checks / smoke tests: TBD
+- Unit tests: 
+  + Backend API logic
+  + Data transforming utilities
+- Integration tests:
+  + Flutter - API communication
+  + Backend database interactions
+  + AI endpoint responses
+- Manual checks / smoke tests: 
+  + Login & authentication
+  + Chat with AI
+  + Add / edit / delete allergy entires
+  + Export report
 
 ### Test data
 - Seed data strategy: TBD
