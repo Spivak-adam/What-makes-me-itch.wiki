@@ -51,20 +51,25 @@ _Owners: Adam Spivak, Maddy Lazar | Last Updated 1-12-2026 | Status: Draft_
   + Export report
 
 ### Test data
-- Seed data strategy: TBD
-- Fixtures strategy: TBD
-- Sensitive data policy: TBD
+- Seed data strategy: 
+  + Local development uses seeded demo users and allergies
+- Fixtures strategy: 
+  + Mock AI responses for deterministic tests
+  + Mock database entries for backend tests
+- Sensitive data policy: 
+  + No real personal or health data in test environments
+  + API keys stored only in .env files (never committed)
 
 ### How to run tests
 ```bash
-# unit
-TBD
+# Flutter unit & widget tests
+flutter test
 
-# integration
-TBD
+# Backend unit tests (Python)
+pytest
 
-# full suite
-TBD
+# Full test suite
+flutter test && pytest
 ```
 
 ## Branching & Release
