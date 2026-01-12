@@ -1,4 +1,4 @@
-_ Owners: Adam Spivak, Maddy Lazar | Last Updated 1-11-2026 | Status: Draft _
+_Owners: Adam Spivak, Maddy Lazar | Last Updated 1-11-2026 | Status: Draft_
 
 # Project Overview & Goals
 
