@@ -2,7 +2,7 @@ _Owners: Adam Spivak, Maddy Lazar | Last Updated 1-12-2026 | Status: Draft_
 
 # Team Standards for Development
 
-- This document defines how our team collaborates, writes code, reviews changes, tests features, and releases updates for What Makes Me Itch?. These standards are intentionally lightweight to support a small team while maintaining consistency, quality, and accountability.
+- This document defines how our team collaborates, writes code, reviews changes, tests features, and releases updates for "What Makes Me Itch?" These standards are intentionally lightweight to support a small team while maintaining consistency, quality, and accountability.
 
 ## Team Communication Standards
 - Primary channel:
