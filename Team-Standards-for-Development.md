@@ -6,8 +6,8 @@ _Owners: Adam Spivak, Maddy Lazar | Last Updated 1-12-2026 | Status: Draft_
 
 ## Team Communication Standards
 - Primary channel:
-* GitHub Issues & Pull Requests (source of truth)
-* Discord
+  + GitHub Issues & Pull Requests (source of truth)
+  + Discord
 - Response expectations: TBD
 - Meeting cadence: TBD
 - Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
