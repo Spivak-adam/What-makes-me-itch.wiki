@@ -2,14 +2,14 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 # Project Overview & Goals
 
-> A one-page summary of the problem, who benefits, and what “success” looks like (a short demo checklist works well). This anchors the team and gives graders a clear lens for evaluation.
+> "What makes me itch" is an allergy tracking app for users to chat with an AI, which helps track and build an allergy portfolio. As the portfolio builds, the AI can caution the user about what may cause a reaction, allowing them to choose more beneficial options.
 
 ## One-page summary
 ### Problem
-- TBD
+ - Many people are unable to afford health insurance or allergy tests. They have to go through life figuring out their allergies through trial and error.
 
 ### Who benefits
-- TBD
+- People who don't have health insurance
 
 ### What success looks like
-- TBD
+- People can track their allergies over time.
