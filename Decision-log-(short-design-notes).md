@@ -1,4 +1,4 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owners: Adam Spivak, Maddy Lazar | Last Updated 1-12-2026 | Status: Draft_
 
 # Decision Log (short design notes)
 
