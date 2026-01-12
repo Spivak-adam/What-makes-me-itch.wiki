@@ -4,8 +4,10 @@ _Owners: Adam Spivak, Maddy Lazar | Last Updated 1-12-2026 | Status: Draft_
 
 - This document defines how our team collaborates, writes code, reviews changes, tests features, and releases updates for What Makes Me Itch?. These standards are intentionally lightweight to support a small team while maintaining consistency, quality, and accountability.
 
-## Team Communication Standards (461 policy summary)
-- Primary channel: TBD
+## Team Communication Standards
+- Primary channel:
+* GitHub Issues & Pull Requests (source of truth)
+* Discord
 - Response expectations: TBD
 - Meeting cadence: TBD
 - Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
