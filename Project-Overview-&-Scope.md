@@ -13,8 +13,3 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 ### What success looks like
 - TBD
-
-## Short demo checklist
-- [ ] TBD
-- [ ] TBD
-- [ ] TBD
