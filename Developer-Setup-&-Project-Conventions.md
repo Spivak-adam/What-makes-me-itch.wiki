@@ -29,7 +29,7 @@ cd ../flutter_app
 flutter pub get
 Environment variables
 
-The backend requires environment variables to connect to the database.
+## The backend requires environment variables to connect to the database.
 
 DB_HOST = Database host (ex: localhost)
 
@@ -39,14 +39,14 @@ DB_PASSWORD = MySQL password
 
 DB_NAME = Database name
 
-These can be configured in a .env file or exported in the system environment before running the backend.
+## These can be configured in a .env file or exported in the system environment before running the backend.
 
 Run locally
 Start backend
 cd backend
 python app.py
 
-The backend server will start on:
+## The backend server will start on:
 
 http://localhost:5000
 Start Flutter app
