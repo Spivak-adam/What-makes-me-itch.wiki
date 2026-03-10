@@ -6,31 +6,23 @@ _Owners: Adam Spivak, Maddy Lazar | Last Updated 1-12-2026 | Status: Draft_
 
 ## Big picture
 ### Components
-- Client/UI: TBD
-- API/service(s): TBD
-- Data store(s): TBD
-- External dependencies: TBD
+- Client/UI: Flutter web application that allows users to log in and create/view journal entries.
+- API/service(s): Flask backend API that handles authentication, entry creation, and communication with the database.
+- Data store(s): MySQL database used to store user accounts and journal entries.
+- External dependencies: Python libraries (Flask, Werkzeug), Flutter packages, and HTTP requests used for communication between the frontend and backend.
 
 ### Data flow
-1. TBD
-2. TBD
-3. TBD
+1. The user interacts with the Flutter UI (login, create entry, view entries).
+2. The UI sends HTTP requests to the Flask backend API.
+3. The backend processes the request, interacts with the MySQL database, and returns the appropriate response to the UI.
 
 ## Diagram
 Use a simple diagram that communicates the main parts and how they talk.
 
 ```mermaid
 flowchart LR
-  User --> UI
-  UI --> API
-  API --> DB
-```
-
-## Key assumptions
-- TBD
-- TBD
-
-## Notes for diagrams, images, and rich docs
-- Prefer simple diagrams over dense architecture pictures; link to the full design doc if needed.
-- If you include images, ensure they have alt text and are stable URLs.
-
+  User --> FlutterUI
+  FlutterUI -->|HTTP Request| FlaskAPI
+  FlaskAPI -->|Query| MySQLDB
+  MySQLDB -->|Data Response| FlaskAPI
+  FlaskAPI -->|JSON Response| FlutterUI
